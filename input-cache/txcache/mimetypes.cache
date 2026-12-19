@@ -19,7 +19,6 @@ v: {
   "system" : "urn:ietf:bcp:13",
   "server" : "https://tx.fhir.org/r4",
   "diagnostics" : "0ms tx-op\n1ms urn:ietf:bcp:13/vs: Validate \"[urn:ietf:bcp:13#text/cql (\"undefined\")]\"\n1ms urn:ietf:bcp:13/vs: Check \"urn:ietf:bcp:13#text/cql\"\n1ms urn:ietf:bcp:13/vs: CodeSystem found: urn:ietf:bcp:13|null for urn:ietf:bcp:13\n1ms urn:ietf:bcp:13/vs: check code in (urn:ietf:bcp:13) at Coding\n1ms urn:ietf:bcp:13/vs: Code \"text/cql\" found in urn:ietf:bcp:13|null",
-  "unknown-systems" : "",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -48,6 +47,7 @@ v: {
   }
 }}####
 e: {
+  "class" : "UNKNOWN",
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
@@ -118,7 +118,6 @@ v: {
   "system" : "urn:ietf:bcp:13",
   "server" : "https://tx.fhir.org/r4",
   "diagnostics" : "0ms tx-op\n1ms urn:ietf:bcp:13/vs: Validate \"[urn:ietf:bcp:13#application/sparql-results+xml (\"application/sparql-results+xml\")]\"\n1ms urn:ietf:bcp:13/vs: Check \"urn:ietf:bcp:13#application/sparql-results+xml\"\n1ms urn:ietf:bcp:13/vs: CodeSystem found: urn:ietf:bcp:13|null for urn:ietf:bcp:13\n1ms urn:ietf:bcp:13/vs: check code in (urn:ietf:bcp:13) at Coding\n1ms urn:ietf:bcp:13/vs: Code \"application/sparql-results+xml\" found in urn:ietf:bcp:13|null",
-  "unknown-systems" : "",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -145,7 +144,6 @@ v: {
   "code" : "application/sql",
   "system" : "urn:ietf:bcp:13",
   "server" : "https://tx.fhir.org/r4",
-  "unknown-systems" : "",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -172,7 +170,6 @@ v: {
   "code" : "application/xquery",
   "system" : "urn:ietf:bcp:13",
   "server" : "https://tx.fhir.org/r4",
-  "unknown-systems" : "",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -199,7 +196,6 @@ v: {
   "system" : "urn:ietf:bcp:13",
   "server" : "https://tx.fhir.org/r4",
   "diagnostics" : "0ms tx-op\n1ms urn:ietf:bcp:13/vs: Validate \"[urn:ietf:bcp:13#text/html (\"undefined\")]\"\n1ms urn:ietf:bcp:13/vs: Check \"urn:ietf:bcp:13#text/html\"\n1ms urn:ietf:bcp:13/vs: CodeSystem found: urn:ietf:bcp:13|null for urn:ietf:bcp:13\n1ms urn:ietf:bcp:13/vs: check code in (urn:ietf:bcp:13) at Coding\n1ms urn:ietf:bcp:13/vs: Code \"text/html\" found in urn:ietf:bcp:13|null",
-  "unknown-systems" : "",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -228,6 +224,7 @@ v: {
   }
 }}####
 e: {
+  "class" : "UNKNOWN",
   "source" : tx.fhir.org,
   "valueSet" : {
   "resourceType" : "ValueSet",
@@ -275,5 +272,155 @@ e: {
   }
 },
   "error" : ""
+}
+-------------------------------------------------------------------------------------
+{"hierarchical" : false, "valueSet" :{
+  "resourceType" : "ValueSet",
+  "compose" : {
+    "inactive" : false,
+    "include" : [{
+      "system" : "urn:ietf:bcp:13",
+      "concept" : [{
+        "code" : "application/sparql-results+xml",
+        "display" : "application/sparql-results+xml"
+      },
+      {
+        "code" : "application/sql",
+        "display" : "application/sql"
+      },
+      {
+        "code" : "application/xquery",
+        "display" : "application/xquery"
+      }]
+    }]
+  }
+}}####
+e: {
+  "source" : tx.fhir.org,
+  "valueSet" : {
+  "resourceType" : "ValueSet",
+  "status" : "active",
+  "expansion" : {
+    "identifier" : "urn:uuid:8f26c515-1783-41e2-bd24-59567f0d0641",
+    "timestamp" : "2026-09-19T17:58:58.904Z",
+    "total" : 3,
+    "offset" : 0,
+    "parameter" : [{
+      "name" : "excludeNested",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "includeDefinition",
+      "valueBoolean" : false
+    },
+    {
+      "name" : "offset",
+      "valueInteger" : 0
+    },
+    {
+      "name" : "count",
+      "valueInteger" : 1000
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "urn:ietf:bcp:13"
+    }],
+    "contains" : [{
+      "system" : "urn:ietf:bcp:13",
+      "code" : "application/sparql-results+xml",
+      "display" : "application/sparql-results+xml"
+    },
+    {
+      "system" : "urn:ietf:bcp:13",
+      "code" : "application/sql",
+      "display" : "application/sql"
+    },
+    {
+      "system" : "urn:ietf:bcp:13",
+      "code" : "application/xquery",
+      "display" : "application/xquery"
+    }]
+  }
+},
+  "error" : ""
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:ietf:bcp:13",
+  "code" : "application/sparql-results+xml",
+  "display" : "application/sparql-results+xml"
+}, "valueSet" :null, "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "x-system-cache-id",
+    "valueString" : "dc8fd4bc-091a-424a-8a3b-6198ef146891"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "application/sparql-results+xml",
+  "code" : "application/sparql-results+xml",
+  "system" : "urn:ietf:bcp:13",
+  "server" : "https://tx.fhir.org/r4",
+  "diagnostics" : "0ms tx-op\n0ms urn:ietf:bcp:13/vs: Validate \"[urn:ietf:bcp:13#application/sparql-results+xml (\"application/sparql-results+xml\")]\"\n0ms urn:ietf:bcp:13/vs: Check \"urn:ietf:bcp:13#application/sparql-results+xml\"\n1ms urn:ietf:bcp:13/vs: CodeSystem found: urn:ietf:bcp:13|null for urn:ietf:bcp:13\n1ms urn:ietf:bcp:13/vs: check code in (urn:ietf:bcp:13) at Coding\n1ms urn:ietf:bcp:13/vs: Code \"application/sparql-results+xml\" found in urn:ietf:bcp:13|null",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:ietf:bcp:13",
+  "code" : "application/sql",
+  "display" : "application/sql"
+}, "valueSet" :null, "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "x-system-cache-id",
+    "valueString" : "dc8fd4bc-091a-424a-8a3b-6198ef146891"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "application/sql",
+  "code" : "application/sql",
+  "system" : "urn:ietf:bcp:13",
+  "server" : "https://tx.fhir.org/r4",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "urn:ietf:bcp:13",
+  "code" : "application/xquery",
+  "display" : "application/xquery"
+}, "valueSet" :null, "langs":"en", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "x-system-cache-id",
+    "valueString" : "dc8fd4bc-091a-424a-8a3b-6198ef146891"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "en"
+  }]
+}}####
+v: {
+  "display" : "application/xquery",
+  "code" : "application/xquery",
+  "system" : "urn:ietf:bcp:13",
+  "server" : "https://tx.fhir.org/r4",
+  "issues" : {
+  "resourceType" : "OperationOutcome"
+}
+
 }
 -------------------------------------------------------------------------------------
